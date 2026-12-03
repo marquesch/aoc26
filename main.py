@@ -6,11 +6,13 @@ import time
 from contextlib import contextmanager
 
 import dusty_shed
+import foggy_forest
 import fulminating_farmland
 
 days = {
     1: dusty_shed.solution,
     2: fulminating_farmland.solution,
+    3: foggy_forest.solution,
 }
 
 parser = argparse.ArgumentParser(description="AoC 2026")
